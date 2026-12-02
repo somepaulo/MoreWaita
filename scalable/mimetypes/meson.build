@@ -290,6 +290,7 @@ link_files = {
     ],
     'application-x-spectrum.svg': [
         'application-x-spectrum-tzx.svg',
+        'application-x-spectrum-z80.svg',
         'application-x-z80.svg',
         'x-spectrum-tzx.svg',
         'x-spectrum-z80.svg',
