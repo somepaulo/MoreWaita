@@ -2,9 +2,16 @@
 
 <mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
   <mime-type type="application/pgp-keys">
-    <comment>RSA key</comment>
-    <glob pattern="*.key"/>
-    <glob pattern="*.pub"/>
-    <glob pattern="*.ppk"/>
+    <comment>OpenSSH / PEM key</comment>
+    <sub-class-of type="text/plain"/>
+    <magic priority="80">
+      <match value="-----BEGIN OPENSSH PRIVATE KEY-----" type="string" offset="0"/>
+      <match value="ssh-rsa " type="string" offset="0"/>
+      <match value="ssh-ed25519 " type="string" offset="0"/>
+      <match value="ecdsa-sha2-" type="string" offset="0"/>
+    </magic>
+    <glob pattern="*.key" weight="80"/>
+    <glob pattern="*.pub" weight="80"/>
+    <glob pattern="*.ppk" weight="80"/>
   </mime-type>
 </mime-info>
