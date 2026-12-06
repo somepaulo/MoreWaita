@@ -913,6 +913,7 @@ _These are the icons currently in git, versioned theme releases will be behind m
 ![icon](./scalable/places/folder-private-legacy.svg "Private")
 ![icon](./scalable/places/folder-projects-legacy.svg "Projects")
 ![icon](./scalable/places/folder-python-legacy.svg "Python")
+![icon](./scalable/places/io.github.sofusa.qobine.svg "Qobine")
 ![icon](./scalable/places/folder-r-legacy.svg "R")
 ![icon](./scalable/places/folder-raspberry-pi-legacy.svg "Raspberry Pi")
 ![icon](./scalable/places/folder-reaper-legacy.svg "Reaper")
