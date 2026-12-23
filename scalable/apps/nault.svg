@@ -1,0 +1,18 @@
+<svg width="128" height="128" viewBox="0 0 128 128" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <!-- Nault, a wallet for Nano (XNO) -->
+  <defs>
+    <linearGradient id="nault-face" x1="64" y1="10" x2="64" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0" style="stop-color:#62a0ea" />
+      <stop offset="1" style="stop-color:#3c82dc" />
+    </linearGradient>
+    <linearGradient id="nault-depth" x1="12" y1="0" x2="116" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" style="stop-color:#1c5fb4" />
+      <stop offset="0.5" style="stop-color:#2a6fc6" />
+      <stop offset="1" style="stop-color:#1a5aad" />
+    </linearGradient>
+  </defs>
+  <path d="M 52.1366,23.2428 A 14.5957 14.5957 0 0 0 75.8634,23.2428 A 22.1406 22.1406 0 1 1 106.7572,54.1366 A 14.5957 14.5957 0 0 0 106.7572,77.8634 A 22.1406 22.1406 0 1 1 80.9616,77.8634 A 14.5957 14.5957 0 0 0 80.9616,54.1366 A 22.1406 22.1406 0 0 1 75.8634,49.0384 A 14.5957 14.5957 0 0 0 52.1366,49.0384 A 22.1406 22.1406 0 1 1 52.1366,23.2428 Z" style="fill:url(#nault-depth)" />
+  <path d="M 52.1366,19.2428 A 14.5957 14.5957 0 0 0 75.8634,19.2428 A 22.1406 22.1406 0 1 1 106.7572,50.1366 A 14.5957 14.5957 0 0 0 106.7572,73.8634 A 22.1406 22.1406 0 1 1 80.9616,73.8634 A 14.5957 14.5957 0 0 0 80.9616,50.1366 A 22.1406 22.1406 0 0 1 75.8634,45.0384 A 14.5957 14.5957 0 0 0 52.1366,45.0384 A 22.1406 22.1406 0 1 1 52.1366,19.2428 Z" style="fill:url(#nault-face)" />
+  <circle cx="34.1406" cy="95.8594" r="22.1406" style="fill:#8fb1dd" />
+  <circle cx="34.1406" cy="91.8594" r="22.1406" style="fill:#c0d5f0" />
+</svg>
